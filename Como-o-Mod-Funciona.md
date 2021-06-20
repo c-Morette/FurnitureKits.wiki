@@ -1,1 +1,0 @@
-O Mod se baseia em você criar seus próprios kits através da Mesa de Trabalho (WorkBench), mas para criar seus Kits você vai precisar achar e anexar na Mesa de Trabalho a Caixa de Ferramenta (ToolBox) e o Diagrama (BluePrint), a partir desse momento você ira conseguir fazer seus crafts.
