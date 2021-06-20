@@ -2,7 +2,7 @@
 A Receita dos itens vai se basear na utilização da Mesa de Trabalho. Para fazer a receita dos itens você ira precisar encontrar a Caixa de Ferramentas e o Diagrama, após encontrar ambos você ira precisar anexa-los a sua Mesa de Trabalho, pois somente quando possuir ambos anexados as receitas irão ser liberadas.
 
 **Caixa de Ferramentas**
-![](https://prnt.sc/164bu64)
+![](https://imgur.com/IAVx6ri)
 
 **Diagrama**
 ![](https://prnt.sc/164bxeu)
