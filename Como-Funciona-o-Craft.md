@@ -31,6 +31,6 @@ Para fazer a desmontagem do Kit você ira primeiramente precisar anexar a sua **
 `[1] Alicate`
 
 `[1] Chave de fenda` 
-após ter feito isso você precisara remover todos os **Itens**`No Inventario` e `Anexados` ao seu Kit, assim liberando a opção de desmontar.
+após ter feito isso você precisara remover todos os **Itens**`No Inventario` e `Anexados` ao seu Kit[Cofre, Quadro e Prateleira], assim liberando a opção de desmontar.
 
-Para a **Mesa de Trabalho** você precisa remover todos os **Itens**`No Inventario` e `Anexados` e depois de um **Martelo**
+Para a **Mesa de Trabalho** você precisa remover todos os **Itens**`No Inventario` e `Anexados` e depois de um **Martelo** para realizar a desmontagem.
