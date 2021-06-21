@@ -22,3 +22,11 @@ Com a Mesa de Trabalho pronta anexe as ferramentas listadas acima e se aproxime 
 `[10] Chapas de Metal + Mesa de Trabalho = Quadro de Armas`
 
 `[10] Chapas de Metal + Mesa de Trabalho = Prateleira`
+
+## **Como Desmontar**
+Para fazer a desmontagem do Kit você ira primeiramente precisar anexar a sua **Caixa de Ferramentas**
+`[1] Martelo`
+`[1] Alicate`
+`[1] Chave de fenda` após ter feito isso você precisara remover todos os **Itens**`No Inventario` e `Anexados` ao seu Kit, assim liberando a opção de desmontar.
+
+Para a **Mesa de Trabalho** você precisa remover todos os **Itens**`No Inventario` e `Anexados` e depois de um **Martelo**
