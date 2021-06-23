@@ -17,11 +17,18 @@ Qualquer problema de incompatibilidade com certo item ou Mod, favor entrar em co
 ## **Compatibilidade**
 
 • Compatibilidade:
+
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀- MuchStuffPack (OK)
+
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀- GunRack (Ok) 
+
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀- MassManyItens (Parciamente)
+
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀- Modulas Vest System (Ok)
+
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀- Base Furniture Mods 3.0 (Ok)
+
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀- MungHard (Ok)
+
 
 
