@@ -14,3 +14,14 @@ O Mod se baseia em você criar seus próprios kits através da Mesa de Trabalho 
 Qualquer problema de incompatibilidade com certo item ou Mod, favor entrar em contato via Discord: **Morette#8621**
 
 
+## **Compatibilidade**
+
+• Compatibilidade:
+ ⠀⠀⠀⠀⠀⠀⠀⠀⠀- MuchStuffPack (OK)
+ ⠀⠀⠀⠀⠀⠀⠀⠀⠀- GunRack (Ok) 
+ ⠀⠀⠀⠀⠀⠀⠀⠀⠀- MassManyItens (Parciamente)
+ ⠀⠀⠀⠀⠀⠀⠀⠀⠀- Modulas Vest System (Ok)
+ ⠀⠀⠀⠀⠀⠀⠀⠀⠀- Base Furniture Mods 3.0 (Ok)
+ ⠀⠀⠀⠀⠀⠀⠀⠀⠀- MungHard (Ok)
+
+
