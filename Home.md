@@ -6,3 +6,11 @@ O Mod se baseia em você criar seus próprios kits através da Mesa de Trabalho 
 ● [Como Funciona os Crafts](https://github.com/MoretteBoBConstrutor/FurnitureKits/wiki/Como-Funciona-o-Craft)
 
 
+
+
+
+
+
+Qualquer problema de incompatibilidade com certo item ou Mod, favor entrar em contato via Discord: **Morette#8621**
+
+
