@@ -17,11 +17,11 @@ Para dar inicio, primeiro você terá que fazer sua Mesa de Trabalho
 
 Com a Mesa de Trabalho pronta anexe as ferramentas listadas acima e se aproxime para fazer as receitas:
 
-`[10] Chapas de Metal + Mesa de Trabalho = Cofre de Armas`
+`[7] Chapas de Metal + Mesa de Trabalho = Cofre de Armas`
 
-`[10] Chapas de Metal + Mesa de Trabalho = Quadro de Armas`
+`[5] Chapas de Metal + Mesa de Trabalho = Quadro de Armas`
 
-`[10] Chapas de Metal + Mesa de Trabalho = Prateleira`
+`[3] Chapas de Metal + Mesa de Trabalho = Prateleira`
 
 ## **Como Desmontar**
 Para fazer a desmontagem do Kit você ira primeiramente precisar anexar a sua **Caixa de Ferramentas**
