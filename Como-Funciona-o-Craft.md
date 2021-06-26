@@ -23,6 +23,8 @@ Com a Mesa de Trabalho pronta anexe as ferramentas listadas acima e se aproxime 
 
 `[3] Chapas de Metal + Mesa de Trabalho = Prateleira`
 
+`[3] Chapas de Metal + Mesa de Trabalho = Geladeira`
+
 `[1] Kit de Primeiro Socorros + Mesa de Trabalho = Caixa medica`
 
 ## **Como Desmontar**
