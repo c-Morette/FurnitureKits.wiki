@@ -25,6 +25,8 @@ Com a Mesa de Trabalho pronta anexe as ferramentas listadas acima e se aproxime 
 
 `[3] Chapas de Metal + Mesa de Trabalho = Geladeira`
 
+`[3] Chapas de Metal + Mesa de Trabalho = Fogão`
+
 `[1] Kit de Primeiro Socorros + Mesa de Trabalho = Caixa medica`
 
 ## **Como Desmontar**
@@ -35,6 +37,6 @@ Para fazer a desmontagem do Kit você ira primeiramente precisar anexar a sua **
 `[1] Alicate`
 
 `[1] Chave de fenda` 
-após ter feito isso você precisara remover todos os **Itens**`No Inventario` e `Anexados` ao seu **Kit** `[Cofre, Quadro, Prateleira e Caixa medica]`, assim liberando a opção de desmontar.
+após ter feito isso você precisara remover todos os **Itens**`No Inventario` e `Anexados` ao seu **Kit** `[Cofre, Quadro, Prateleira, Caixa medica, Geladeira e Fogão]`, assim liberando a opção de desmontar.
 
 Para a **Mesa de Trabalho** você precisa remover todos os **Itens**`No Inventario` e `Anexados` e depois de um **Martelo** para realizar a desmontagem.
