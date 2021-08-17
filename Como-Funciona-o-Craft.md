@@ -15,7 +15,7 @@ Para dar inicio, primeiro você terá que fazer sua Mesa de Trabalho
 
 `[1] WoodenLog + [10] WoodenPlaks = Mesa de trabalho`
 
-Com a Mesa de Trabalho pronta anexe as ferramentas listadas acima e se aproxime com o martelo em mãos `[Builder Hammer]`para fazer as receitas:
+Com a Mesa de Trabalho pronta anexe as ferramentas listadas acima e os materiais listados abaixo, após isso se aproxime com o martelo em mãos `[Builder Hammer]`para fazer as receitas:
 
 `[7] Chapas de Metal + [10] Tabuas de Madeira + [10] Pregos + Mesa de Trabalho = Cofre de Armas`
 
