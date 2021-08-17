@@ -29,14 +29,14 @@ With the workbench ready attach the tools listed above and the materials listed 
 
 `[1] Metal Sheet + [10] Wooden Plaks + [10] Nail + WorkBench + [In hands] Builder Hammer = Medical Bag`
 
-## **Como Desmontar**
-Para fazer a desmontagem do Kit você ira primeiramente precisar anexar a sua **Caixa de Ferramentas**
+## **How to disassemble**
+To disassemble the Kit you will first need to attach your **Toolbox**
 
-`[1] Martelo`
+`[1] Hammer`
 
-`[1] Alicate`
+`[1] Plier`
 
-`[1] Chave de fenda` 
-após ter feito isso você precisara remover todos os **Itens**`No Inventario` e `Anexados` ao seu **Kit** `[Cofre, Quadro, Prateleira, Caixa medica, Geladeira e Fogão]`, assim liberando a opção de desmontar.
+`[1] Screwdriver` 
+after doing this you will need to remove all **Items**`In Inventory` and `Attached` to your **Kit** `[GunRack, GunWall, Shelf, Medical Box, Fridge, Stove....]`, thus releasing the option to disassemble.
 
-Para a **Mesa de Trabalho** você precisa remover todos os **Itens**`No Inventario` e `Anexados` e depois de um **Martelo** para realizar a desmontagem.
+For **Workbench** you need to remove all **Items**`In Inventory` and `Attached` and after a **Hammer** in hand to perform the disassembly.
