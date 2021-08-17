@@ -1,11 +1,11 @@
 # **Tools**
 Item revenue will be based on Work bench usage. To make the item recipe you will need to find the Toolbox and Blueprint, after finding both you will need to attach them to your Work bench, because only when you have both attached will the recipes be released.
 
-**Caixa de Ferramentas**
+**Toolbox**
 
 ![](https://github.com/MoretteBoBConstrutor/FurnitureKits/blob/main/ImagensKits/ToolBox.png)
 
-**Diagrama**
+**Blueprint**
 
 ![](https://github.com/MoretteBoBConstrutor/FurnitureKits/blob/main/ImagensKits/Screenshot_5.png)
 
