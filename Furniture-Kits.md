@@ -30,5 +30,7 @@ Qualquer problema de incompatibilidade com certo item ou Mod, favor entrar em co
 
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀- MungHard (Ok)
 
+ ⠀⠀⠀⠀⠀⠀⠀⠀⠀- Code Lock (Ok) (Addon Mod)
+
 
 
