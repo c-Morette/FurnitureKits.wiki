@@ -17,17 +17,17 @@ Para dar inicio, primeiro você terá que fazer sua Mesa de Trabalho
 
 Com a Mesa de Trabalho pronta anexe as ferramentas listadas acima e se aproxime com o martelo em mãos `[Builder Hammer]`para fazer as receitas:
 
-`[7] Chapas de Metal + Mesa de Trabalho = Cofre de Armas`
+`[7] Chapas de Metal + [10] Tabuas de Madeira + [10] Pregos + Mesa de Trabalho = Cofre de Armas`
 
-`[5] Chapas de Metal + Mesa de Trabalho = Quadro de Armas`
+`[5] Chapas de Metal + [12] Tabuas de Madeira + [10] Pregos + Mesa de Trabalho = Quadro de Armas`
 
-`[3] Chapas de Metal + Mesa de Trabalho = Prateleira`
+`[3] Chapas de Metal + [10] Tabuas de Madeira + [10] Pregos + [2] Fios de Metal + Mesa de Trabalho = Prateleira`
 
-`[3] Chapas de Metal + Mesa de Trabalho = Geladeira`
+`[3] Chapas de Metal + [10] Tabuas de Madeira + [10] Pregos + Mesa de Trabalho = Geladeira`
 
-`[3] Chapas de Metal + Mesa de Trabalho = Fogão`
+`[3] Chapas de Metal + [10] Tabuas de Madeira + [10] Pregos + Mesa de Trabalho = Fogão`
 
-`[1] Kit de Primeiro Socorros + Mesa de Trabalho = Caixa medica`
+`[1] Chapas de Metal + [10] Tabuas de Madeira + [10] Pregos + Mesa de Trabalho = Caixa medica`
 
 ## **Como Desmontar**
 Para fazer a desmontagem do Kit você ira primeiramente precisar anexar a sua **Caixa de Ferramentas**
