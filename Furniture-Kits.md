@@ -1,6 +1,6 @@
-**Bem vindo ao Mod Furniture Kits**
+**Welcome to Mod Furniture Kits**
 
-O Mod se baseia em você criar seus próprios kits através da Mesa de Trabalho (WorkBench), mas para criar seus Kits você vai precisar achar e anexar na Mesa de Trabalho a Caixa de Ferramenta (ToolBox) e o Diagrama (BluePrint), a partir desse momento você ira conseguir fazer seus crafts.
+The Mod is based on you creating your own kits through the WorkBench, but to create your Kits you will need to find and attach the ToolBox and BluePrint to the Workbench. From that moment you will be able to make your crafts.
 
 
 ● [How Craft Works](https://github.com/MoretteBoBConstrutor/FurnitureKits/wiki/Como-Funciona-o-Craft)
@@ -11,10 +11,10 @@ O Mod se baseia em você criar seus próprios kits através da Mesa de Trabalho 
 
 
 
-Qualquer problema de incompatibilidade com certo item ou Mod, favor entrar em contato via Discord: **Morette#8621**
+Any incompatibility issue with a certain item or Mod, please contact by Discord: **Morette#8621**
 
 
-## **Compatibilidade**
+## **Compatibility**
 
 • Compatibilidade:
 
