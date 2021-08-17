@@ -1,5 +1,5 @@
 # **Ferramentas**
-A Receita dos itens vai se basear na utilização da Mesa de Trabalho. Para fazer a receita dos itens você ira precisar encontrar a Caixa de Ferramentas e o Diagrama, após encontrar ambos você ira precisar anexa-los a sua Mesa de Trabalho, pois somente quando possuir ambos anexados as receitas irão ser liberadas.
+Item revenue will be based on Work bench usage. To make the item recipe you will need to find the Toolbox and Blueprint, after finding both you will need to attach them to your Work bench, because only when you have both attached will the recipes be released.
 
 **Caixa de Ferramentas**
 
