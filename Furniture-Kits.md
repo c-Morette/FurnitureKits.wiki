@@ -3,7 +3,7 @@
 The Mod is based on you creating your own kits through the WorkBench, but to create your Kits you will need to find and attach the ToolBox and BluePrint to the Workbench. From that moment you will be able to make your crafts.
 
 
-● [How Craft Works](https://github.com/MoretteBoBConstrutor/FurnitureKits/wiki/Como-Funciona-o-Craft)
+● [How Craft Works](https://github.com/MoretteBoBConstrutor/FurnitureKits/wiki/How-Craft-Works)
 
 
 
