@@ -1,5 +1,5 @@
 # **Tools**
-Item Recipes will be based on Workbench usage. To make the item recipe you will need to find the Toolbox and Blueprint, after finding both you will need to attach them to your Workbench, because only when you have both attached will the recipes be released.
+Item recipes will be based on Workbench usage. To make the item recipe you will need to find the Toolbox and the Blueprint, after finding both you will need to attach them to your Workbench, because only when you have both attached and the Build Hammer in hand will the recipes be released.
 
 **Toolbox**
 
@@ -8,6 +8,10 @@ Item Recipes will be based on Workbench usage. To make the item recipe you will 
 **Blueprint**
 
 ![](https://github.com/MoretteBoBConstrutor/FurnitureKits/blob/main/ImagensKits/Screenshot_5.png)
+
+**Build Hammer**
+
+![](https://github.com/MoretteBoBConstrutor/FurnitureKits/blob/main/ImagensKits/Screenshot_3.png)
 
 
 ## **Recipes**
